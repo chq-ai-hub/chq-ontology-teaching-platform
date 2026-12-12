@@ -2,7 +2,7 @@
 
 > Ontology & Knowledge Graph Interactive Teaching Platform
 
-© 2026 Richard Chen · CHQ · Future Center China · All Rights Reserved
+© 2026 Richard Chen · CHQ · All Rights Reserved
 
 基于汽车零部件供应链案例的本体论教学课件（Reveal.js 42页）+ 知识图谱可视化建模平台（力导图/本体编辑/三类函数演示），支持教师 Speaker View 演讲话术与学生同步浏览。
 
@@ -57,5 +57,5 @@ python3 -m http.server 8765
 
 ## 版权声明
 
-© 2026 Richard Chen · CHQ · Future Center China
+© 2026 Richard Chen · CHQ
 All Rights Reserved · 教学专用
